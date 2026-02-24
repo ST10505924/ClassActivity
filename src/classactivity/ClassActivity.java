@@ -15,18 +15,19 @@ public class ClassActivity {
      */
     public static void main(String[] args) {
        //Coded two signs within a single method using 'tab' and 'next line' escape characters
-    System.out.println("""
-                          ********* \t   xxxxxxxxx  
-                        *    \t     * \t x    \t     x 
-                       *    STOP     *\tx    STOP     x
-                        *\t     *   x\t     x    
-                          ********* \t   xxxxxxxxx
-                             **\t      xx
-                             **\t      xx
-                             **\t      xx
-                             **\t      xx
-                            ****\t     xxxx"""); 
-
+    System.out.println("   ********* \t   xxxxxxxxx  \n *    \t     * \t x    \t     x \n*    STOP     *\tx      GO      x\n *\t     *   x\t     x    \n   ********* \t   xxxxxxxxx\n      **\t      xx\n      **\t      xx\n      **\t      xx\n      **\t      xx\n     ****\t     xxxx");
+        System.out.println("    ******** \t   xxxxxxxxx  ");
+        System.out.println("  *    \t     *\t x    \t     x");
+        System.out.println(" *    STOP    * x      GO     x");
+        System.out.println("  *  \t     *   x  \t     x");
+        System.out.println("    ******** \t   xxxxxxxxx");
+        System.out.println("       **\t       xx");
+        System.out.println("       **\t       xx");
+        System.out.println("       **\t       xx");
+        System.out.println("       **\t       xx");
+        System.out.println("   @  ****\t      xxxx  @");
+        System.out.println("   |                        |");
+        System.out.println("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^");
     }
     
 }
